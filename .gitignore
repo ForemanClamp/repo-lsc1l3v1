@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local config / secrets
+.env
+
+# Runtime data (user-generated; not committed)
+data/*.db
+data/*.db-journal
+uploads/*
+exports/*
+logs/*
+
+# Keep the empty runtime folders tracked
+!uploads/.gitkeep
+!exports/.gitkeep
+!logs/.gitkeep
+!data/.gitkeep
+
+# PyInstaller build artifacts
+build/
+dist/
+*.manifest
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
